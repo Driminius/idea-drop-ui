@@ -34,7 +34,7 @@ export const createIdea = async (newIdea: {
 // so thats why its returning a Promise<void>
 export const deleteIdea = async (ideaId: string): Promise<void> => {
   const res = await api.delete(`/ideas/${ideaId}`);
-  // console.log("invoking delete ", res);
+  console.log("invoking delete ", res);
 };
 
 // Update
