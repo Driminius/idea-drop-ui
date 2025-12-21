@@ -24,7 +24,7 @@ function EditIdeaPage() {
   const { ideaId } = Route.useParams();
   const navigate = useNavigate();
   const { data: idea } = useSuspenseQuery(ideaQueryOptions(ideaId));
-  console.log(idea);
+  //console.log(idea);
 
   const [title, setTitle] = useState(idea.title);
   const [summary, setSummary] = useState(idea.summary);

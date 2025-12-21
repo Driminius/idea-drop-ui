@@ -5,7 +5,7 @@ export const fetchIdeas = async (limit?: number): Promise<Idea[]> => {
   const res = await api.get("/ideas", {
     params: limit ? { _limit: limit } : {},
   });
-  console.log(res.data);
+  //console.log(res.data);
   return res.data;
 };
 
@@ -34,7 +34,7 @@ export const createIdea = async (newIdea: {
 // so thats why its returning a Promise<void>
 export const deleteIdea = async (ideaId: string): Promise<void> => {
   const res = await api.delete(`/ideas/${ideaId}`);
-  console.log("invoking delete ", res);
+  // console.log("invoking delete ", res);
 };
 
 // Update
@@ -53,7 +53,7 @@ export const updateIdea = async (
   }
 ): Promise<Idea> => {
   const res = await api.put(`ideas/${ideaId}`, updatedData);
-  console.log("invoking update method", res);
+  // console.log("invoking update method", res);
   return res.data;
 };
 
