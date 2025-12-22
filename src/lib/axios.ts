@@ -3,7 +3,7 @@ import { getStoredToken2, setStoredAccessToken } from "./authToken";
 import { refreshAccessToken } from "@/api/auth";
 
 const api = axios.create({
-  baseURL: `${import.meta.env.VITE_PRODUCTIONN_API_URL}/api`,
+  baseURL: `https://idea-drop-api-kxur.onrender.com/api`,
   withCredentials: true,
   headers: {
     "Content-Type": "application/json",
